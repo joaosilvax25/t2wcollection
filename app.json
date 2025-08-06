@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "930f51c9-ddd5-4a77-b87e-7065c16f7120"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/930f51c9-ddd5-4a77-b87e-7065c16f7120"
+    },
+    "android": {},
+    "ios": {}
+  }
+}

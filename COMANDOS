@@ -1,0 +1,10 @@
+ENVIAR VERSÃO ATUALIZADA NO OTA
+========================================================
+
+Cada vez que você quiser enviar uma nova versão OTA, basta:
+
+eas update --branch production --message "Alteração XYZ"
+
+e eles verão as mudanças assim que reabrirem o app.
+
+========================================================
